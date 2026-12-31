@@ -1,6 +1,21 @@
 {
   "feed": [
     {
+      "id": "item-1798724056033-69",
+      "date": "2026-12-29",
+      "category": "GATE General",
+      "title": "GATE Correction Window 2027: Editable and Non-Editable Fields, Steps, Fees - Shiksha.com",
+      "summary": "GATE Correction Window 2027: Editable and Non-Editable Fields, Steps, Fees Shiksha.com",
+      "sourceName": "Official News & Portal Alert",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYl9tUmNpeVdxMElSNTBuQm9aZlU1Y1hzTXJSQVRKMHF6SzNDS1c0UXJGMFVPSjdCNTMwNjFSSmlFd1hadjEyVGhjcURDVW5FUkluRUZVWEVpenA4bzMzLUhYcmM3WWVxd29Jb1JFVmpMZUpsbG8zQjFVVmN3QjBlMUdzM1hORmV1V3M0eTZCSmhGLUdfVXc?oc=5",
+      "tags": [
+        "GATE 2026/2027",
+        "Live Feed",
+        "Admissions"
+      ],
+      "verified": true
+    },
+    {
       "id": "item-1798584851901-72",
       "date": "2026-12-29",
       "category": "GATE General",
@@ -732,21 +747,6 @@
         "GATE 2026/2027",
         "Live Feed",
         "PSU Jobs"
-      ],
-      "verified": true
-    },
-    {
-      "id": "item-1796844670070-850",
-      "date": "2026-12-08",
-      "category": "IIT / IISc",
-      "title": "GATE Cutoff 2026 (Out) - Branch Wise Cut Off for IIT, NIT, IIIT - Careers360",
-      "summary": "GATE Cutoff 2026 (Out) - Branch Wise Cut Off for IIT, NIT, IIIT Careers360",
-      "sourceName": "Official News & Portal Alert",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3cVd6cWs5NG1jWGd0Q3R4U3FfVXpkQU5OQm44bl9ZRnExQ2JxU2hMZlB4SzlQOWR0TXhINHQyYWZtaTBHNkV5NGpNM3hwR1EtVmFjNHRNdzBUZWM2SjZVMWJ5VHFnZw?oc=5",
-      "tags": [
-        "GATE 2026/2027",
-        "Live Feed",
-        "Admissions"
       ],
       "verified": true
     }
