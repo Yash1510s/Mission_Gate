@@ -1,6 +1,21 @@
 {
   "feed": [
     {
+      "id": "item-1798757623441-676",
+      "date": "2026-12-29",
+      "category": "PSU & Govt",
+      "title": "GATE 2027 Notification Out, Exam Date, City Allotment, Admit Card, Syllabus - PW",
+      "summary": "GATE 2027 Notification Out, Exam Date, City Allotment, Admit Card, Syllabus PW",
+      "sourceName": "Official News & Portal Alert",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sSUhIZ0R2WlNTOVlSQUJlZ19WQl9PTDFEbHNHaDRuQnlxbTJLemNFVlVtSnE0eWZxRkpLeUpiOUpYWlV6b1VsQUMtQkhsR1QyZGc?oc=5",
+      "tags": [
+        "GATE 2026/2027",
+        "Live Feed",
+        "PSU Jobs"
+      ],
+      "verified": true
+    },
+    {
       "id": "item-1798724056033-69",
       "date": "2026-12-29",
       "category": "GATE General",
@@ -218,6 +233,21 @@
       "summary": "GATE EE Admit Card 2027: Download Electrical Engineering Hall Ticket Careers360",
       "sourceName": "Official News & Portal Alert",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yNEpHM2tOa0czN1diZGxiNlBDanAyVENXS0xTeF92Zjg4clpMbl9PX1VSSUJBbWlqOUxMeGV4RjBKS2FGallyYUNHSWFxaU1CVXNHZXR0R3dhaHd0RVo5TkVXdlBBcXR2TkRhNUV0RQ?oc=5",
+      "tags": [
+        "GATE 2026/2027",
+        "Live Feed",
+        "Admissions"
+      ],
+      "verified": true
+    },
+    {
+      "id": "item-1798757623744-531",
+      "date": "2026-12-16",
+      "category": "IIT / IISc",
+      "title": "GATE Cutoff 2026 (Out) - Branch Wise Cut Off for IIT, NIT, IIIT - Careers360",
+      "summary": "GATE Cutoff 2026 (Out) - Branch Wise Cut Off for IIT, NIT, IIIT Careers360",
+      "sourceName": "Official News & Portal Alert",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3cVd6cWs5NG1jWGd0Q3R4U3FfVXpkQU5OQm44bl9ZRnExQ2JxU2hMZlB4SzlQOWR0TXhINHQyYWZtaTBHNkV5NGpNM3hwR1EtVmFjNHRNdzBUZWM2SjZVMWJ5VHFnZw?oc=5",
       "tags": [
         "GATE 2026/2027",
         "Live Feed",
@@ -713,36 +743,6 @@
       "summary": "BEL Probationary Engineer Exam Date 2026 Out, CBT Exam Scheduled on 22 December Adda247",
       "sourceName": "Official News & Portal Alert",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFR1Wk5UcEw3bWFhb2llN3VUcHdnNXZYZDNqSlNaUXZVdF9OeUl4NUF1SU1kNHFBWndGLXhwYlF1WTJ6TFczYTVlRDQ0djVxM2J5SUwzbkZfcmRmdUtoZWFweG9jSXExaWV6MThyNTFnWldkNEg4cVZLQ0poZjZIMTVFQ29kZnRmZGhhaQ?oc=5",
-      "tags": [
-        "GATE 2026/2027",
-        "Live Feed",
-        "PSU Jobs"
-      ],
-      "verified": true
-    },
-    {
-      "id": "item-1796964793079-778",
-      "date": "2026-12-08",
-      "category": "GATE General",
-      "title": "GATE ECE Syllabus 2027: Electronics & Communication PDF, Subject-Wise Weightage - Shiksha.com",
-      "summary": "GATE ECE Syllabus 2027: Electronics & Communication PDF, Subject-Wise Weightage Shiksha.com",
-      "sourceName": "Official News & Portal Alert",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTlvd2lzX1RIdGIyQk4xcWVxcjJmRE1iTkJQeG1jRTlvNHJXNmN0Q2VXT2w5Rm5SS2VQWTd6eGNOMXJfZ0hUejl4NUFMNkFRR2lsMUNTYjlvZWh0YWZEVjBVUmhBMFF5VU94VkZBSUdBQW1VTFpKTWZrSWE2NEs1cFRhNDJVdnlvR1Vpd1pFaGVMRE5UdVcweFBLdXJxeEZ1UmdxMktLZ0EyLWtOdUZKWXllX1lZRnpU?oc=5",
-      "tags": [
-        "GATE 2026/2027",
-        "Live Feed",
-        "Admissions"
-      ],
-      "verified": true
-    },
-    {
-      "id": "item-1796964793551-376",
-      "date": "2026-12-08",
-      "category": "PSU & Govt",
-      "title": "PSU Recruitment through GATE 2027: Latest Recruitment Notifications, Selection Process - Shiksha.com",
-      "summary": "PSU Recruitment through GATE 2027: Latest Recruitment Notifications, Selection Process Shiksha.com",
-      "sourceName": "Official News & Portal Alert",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmlPb2UwTGNJb0lYOFdCZVJmMjNLNXI1Z3hmYnRPMTZ0Z2N1QjUwalNiUU1yXzFodmpYRTh3NHpvSS0yYlYtLUdxOWdDUGpISl9EVWRzbl9ia2pXa3dhMjZPMzg1bWhPVEpFX2x2X2hPaDdZOEFnakp4T2swTHJCS0MwYzJ3dldqU0Z6cVp3OA?oc=5",
       "tags": [
         "GATE 2026/2027",
         "Live Feed",
